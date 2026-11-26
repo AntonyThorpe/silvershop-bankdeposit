@@ -39,12 +39,15 @@
 ```
 * In addition, provide full instructions beneath the Notes table of `Order.ss`:
 ```html
-    <% if $Total %>
+    <% if $GrandTotal %>
         <% if $TotalOutstanding %>
             <% if $Payments %>
-                <% loop $Payments.last %>
-                    <% if $GatewayTitle == "Bank Deposit" %> <!-- manual gateway title in language file e.g. app/lang/en.yml -->
-                        <% include SilverShop\Model\Order_BankDeposit %>
+                <% loop $Payments %>
+                    <% if $IsLast %>
+                        <% if $GatewayTitle == "Bank Deposit" %>
+                        <!-- manual gateway title as per your language file e.g. app/lang/en.yml -->
+                            <% include SilverShop\Model\Order_BankDeposit %>
+                        <% end_if %>
                     <% end_if %>
                 <% end_loop %>
             <% end_if %>

@@ -189,7 +189,7 @@
                                                 <% end_loop %>
                                                 <tr>
                                                     <th colspan="3"><%t SilverShop\Model\Order.GrandTotal "Grand Total" %></th>
-                                                    <td>$Total.Nice $Currency</td>
+                                                    <td>$GrandTotal.Nice $Currency</td>
                                                 </tr>
                                             </tfoot>
                                         </table>

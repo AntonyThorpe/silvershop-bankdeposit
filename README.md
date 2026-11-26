@@ -2,10 +2,9 @@
 A Silvershop submodule that adds bank deposit as a Payment Method
 
 [![CI](https://github.com/AntonyThorpe/silvershop-bankdeposit/actions/workflows/ci.yml/badge.svg)](https://github.com/AntonyThorpe/silvershop-bankdeposit/actions/workflows/ci.yml)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/antonythorpe/silvershop-bankdeposit/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/antonythorpe/silvershop-bankdeposit/?branch=master)
-[![Latest Stable Version](https://poser.pugx.org/antonythorpe/silvershop-bankdeposit/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-bankdeposit)
+[![Latest Version](https://poser.pugx.org/antonythorpe/silvershop-bankdeposit/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-bankdeposit)
+![PHPStan Level 6](https://img.shields.io/badge/phpstan%20level-6%20of%209-greenishyellow?style=flat-square&logo=php)
 [![Total Downloads](https://poser.pugx.org/antonythorpe/silvershop-bankdeposit/downloads)](https://packagist.org/packages/antonythorpe/silvershop-bankdeposit)
-[![Latest Unstable Version](https://poser.pugx.org/antonythorpe/silvershop-bankdeposit/v/unstable)](https://packagist.org/packages/antonythorpe/silvershop-bankdeposit)
 [![License](https://poser.pugx.org/antonythorpe/silvershop-bankdeposit/license)](https://packagist.org/packages/antonythorpe/silvershop-bankdeposit)
 
 ## Features
@@ -20,7 +19,6 @@ A Silvershop submodule that adds bank deposit as a Payment Method
 ## Requirements
 * [Silvershop module (a Silverstripe module)](https://github.com/silvershop/silvershop-core)
 * [Omnipay/Manual](https://github.com/thephpleague/omnipay-manual)
-* Will need `composer require league/omnipay:^3` too.
 
 ## Warning
 It is assumed that people accessing the Settings folder can be trusted.  This is where the bank account number is entered.  If you think that a YAML file would be more secure, then please feel free to submit a pull request.

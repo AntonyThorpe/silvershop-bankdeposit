@@ -1,7 +1,7 @@
 <!--   this is the test theme -->
 <% include SilverShop\Model\Order_Address %>
 <% include SilverShop\Model\Order_Content %>
-<% if Total %>
+<% if $GrandTotal %>
     <% if $Payments %>
         <% include SilverShop\Model\Order_Payments %>
     <% end_if %>
@@ -48,12 +48,14 @@
 <% end_if %>
 
 <!-- Silvershop Bank Deposit Order.ss -->
-<% if $Total %>
+<% if $GrandTotal %>
     <% if $TotalOutstanding %>
         <% if $Payments %>
-            <% loop $Payments.last %>
-                <% if $GatewayTitle == "Bank Deposit" %>
-                    <% include SilverShop\Model\Order_BankDeposit %>
+            <% loop $Payments %>
+                <% if $IsLast %>
+                    <% if $GatewayTitle == "Bank Deposit" %>
+                        <% include SilverShop\Model\Order_BankDeposit %>
+                    <% end_if %>
                 <% end_if %>
             <% end_loop %>
         <% end_if %>

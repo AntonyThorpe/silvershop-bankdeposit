@@ -9,14 +9,13 @@ on:
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   ci:
-    uses: silverstripe/gha-ci/.github/workflows/ci.yml@v1
+    uses: silverstripe/gha-ci/.github/workflows/ci.yml@v3
     with:
       composer_require_extra:
-        phpunit/phpunit:^9.5
-        symfony/http-foundation:^6.4.0
-        moneyphp/money:^4.3.0
-        silverstripe/installer:^5.1
-        silverstripe/recipe-cms:^5.1
+        phpunit/phpunit:^11.3
+        symfony/http-foundation:^7
+        moneyphp/money:^4.6.0
+        silvershop/core:^6.3.0
 
   phpstan:
     name: PHPStan Static Analysis
